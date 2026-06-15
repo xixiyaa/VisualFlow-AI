@@ -1,0 +1,54 @@
+{
+  "test_mode": false,
+  "reference_image_limit": 10,
+  "categories": {
+    "sku": {
+      "enabled": true,
+      "resolution": "1K",
+      "ratio": "1:1",
+      "retry_count": 2,
+      "prompt_model": {
+        "base_url": "",
+        "api_key": "",
+        "model": "doubao-seed-2-0-lite-260428"
+      },
+      "image_model": {
+        "base_url": "",
+        "api_key": "",
+        "model": ""
+      }
+    },
+    "main": {
+      "enabled": false,
+      "resolution": "1K",
+      "ratio": "1:1",
+      "retry_count": 2,
+      "prompt_model": {
+        "base_url": "",
+        "api_key": "",
+        "model": ""
+      },
+      "image_model": {
+        "base_url": "https://openrouter.ai/api/v1",
+        "api_key": "",
+        "model": "google/gemini-3.1-flash-image-preview"
+      }
+    },
+    "detail": {
+      "enabled": false,
+      "resolution": "1K",
+      "ratio": "2:3",
+      "retry_count": 2,
+      "prompt_model": {
+        "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+        "api_key": "",
+        "model": "doubao-seed-2-0-lite-260428"
+      },
+      "image_model": {
+        "base_url": "https://openrouter.ai/api/v1",
+        "api_key": "",
+        "model": "google/gemini-3.1-flash-image-preview"
+      }
+    }
+  }
+}
